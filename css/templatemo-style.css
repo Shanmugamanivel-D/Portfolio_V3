@@ -91,8 +91,7 @@ a:hover {
 
 .tm-brand-name {
   font-size: 3.8rem;
-      height: 80px;
-
+  line-height: 1.2;
 }
 
 .tm-brand-description {
@@ -208,6 +207,11 @@ a:hover {
 
 p {
   line-height: 1.8;
+  text-align: justify;
+}
+
+.tm-brand-description {
+  text-align: center;
 }
 
 /*
@@ -340,6 +344,10 @@ p {
 
   .tm-portfolio-name {
     justify-content: center;
+    height: auto;
+    min-height: 110px;
+    padding: 24px;
+    font-size: 1.5rem;
   }
 
   .tm-portfolio-name,
@@ -352,18 +360,85 @@ p {
   }
 }
 
-@media (max-width: 572px) {
+@media (max-width: 767px) {
+  body {
+    font-size: 16px;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+
+  #tmWelcome {
+    display: block;
+    min-height: 0;
+    padding: 30px 0;
+  }
+
+  .tm-brand-container-outer {
+    margin-top: 0 !important;
+  }
+
+  .tm-brand-container-inner {
+    max-width: none;
+  }
+
   .tm-brand-container {
-    padding: 45px;
+    padding: 30px 20px;
+  }
+
+  .tm-brand-name {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .tm-welcome-container {
+    position: static;
+    min-height: 0;
+    display: block;
+  }
+
+  .tm-welcome-left {
+    padding: 30px 20px;
+  }
+
+  .tm-welcome-title {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+  }
+
+  .tm-welcome-right {
+    height: auto;
+    padding: 30px 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .tm-welcome-icon {
+    margin-bottom: 15px;
+  }
+
+  #tmContact {
+    min-height: 0;
+  }
+
+  .tm-contact-heading {
+    padding: 16px;
+    font-size: 1.4rem;
+  }
+
+  #tmContactForm {
+    padding: 30px 24px;
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 572px) {
+  .tm-portfolio-description {
+    padding: 20px;
   }
 }
 
 @media (max-width: 443px) {
-  .tm-brand-name {
-    font-size: 3rem;
-  }
-
   .tm-brand-container {
-    padding: 25px;
+    padding: 24px 16px;
   }
 }

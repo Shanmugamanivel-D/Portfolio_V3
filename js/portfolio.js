@@ -77,7 +77,7 @@
         const name = button.dataset.certificateName || "Certificate";
         certificateImage.src = source;
         certificateImage.alt = name;
-        certificateTitle.textContent = name.replace(/\\.(png|jpe?g|webp|pdf)$/i, "");
+        certificateTitle.textContent = name.replace(/\.(png|jpe?g|webp|pdf)$/i, "");
         certificateOriginal.href = source;
         certificateDialog.showModal();
       });

@@ -62,3 +62,33 @@
     mobileLayout.addEventListener("change", setCardState);
   }
 })();
+
+
+  const certificateDialog = document.querySelector(".certificate-dialog");
+  const certificateImage = document.querySelector(".certificate-preview-image");
+  const certificateTitle = document.querySelector("#certificate-dialog-title");
+  const certificateOriginal = document.querySelector(".certificate-original-link");
+  const certificateClose = document.querySelector(".certificate-dialog-close");
+
+  if (certificateDialog && certificateImage && certificateTitle && certificateOriginal) {
+    document.querySelectorAll(".course-certificate-link").forEach((button) => {
+      button.addEventListener("click", () => {
+        const source = button.dataset.certificateSrc;
+        const name = button.dataset.certificateName || "Certificate";
+        certificateImage.src = source;
+        certificateImage.alt = name;
+        certificateTitle.textContent = name.replace(/\\.(png|jpe?g|webp|pdf)$/i, "");
+        certificateOriginal.href = source;
+        certificateDialog.showModal();
+      });
+    });
+
+    certificateClose?.addEventListener("click", () => certificateDialog.close());
+    certificateDialog.addEventListener("click", (event) => {
+      if (event.target === certificateDialog) certificateDialog.close();
+    });
+    certificateDialog.addEventListener("close", () => {
+      certificateImage.removeAttribute("src");
+      certificateImage.alt = "";
+    });
+  }

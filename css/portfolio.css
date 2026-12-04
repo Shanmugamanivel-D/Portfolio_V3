@@ -1859,3 +1859,105 @@ html[data-theme="dark"] .experience-section .timeline {
     background-position: center;
   }
 }
+
+
+/* Refined section photography: visible in light mode, calm contrast in dark mode. */
+.what-section {
+  background-image:
+    linear-gradient(110deg, rgba(248,250,255,.80), rgba(248,250,255,.72)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=75");
+}
+.about-section {
+  background-image:
+    linear-gradient(105deg, rgba(255,255,255,.82), rgba(248,250,255,.75)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=75");
+}
+.skills-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.81), rgba(247,249,255,.74)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=75");
+}
+.projects-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.82), rgba(247,249,255,.75)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=75");
+}
+.experience-section {
+  background-image:
+    linear-gradient(110deg, rgba(255,255,255,.82), rgba(248,250,255,.76)),
+    url("https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1800&q=75");
+}
+.courses-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.82), rgba(247,249,255,.75)),
+    url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1800&q=75");
+}
+.contact-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.82), rgba(247,249,255,.75)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=75");
+}
+
+/* A shared dark-mode canvas makes Projects flow naturally into Experience. */
+html[data-theme="dark"] .what-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.83), rgba(16,23,42,.76)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .about-section {
+  background-image:
+    linear-gradient(105deg, rgba(16,23,42,.84), rgba(21,29,49,.77)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .skills-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.84), rgba(21,29,49,.77)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .projects-section,
+html[data-theme="dark"] .experience-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.84), rgba(21,29,49,.78)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=75");
+  background-attachment: fixed;
+  background-position: center center;
+  background-size: cover;
+}
+html[data-theme="dark"] .courses-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.84), rgba(21,29,49,.77)),
+    url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .contact-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.84), rgba(21,29,49,.77)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=75");
+}
+
+/* Preserve legibility above the more visible photography. */
+.what-section .service-card,
+.skills-section .skill-card,
+.projects-section .project-card:not(.project-featured),
+.courses-section .courses-accordion,
+.contact-section .contact-card {
+  background-color: rgba(255,255,255,.91);
+}
+.about-section .about-copy,
+.experience-section .timeline {
+  background-color: rgba(255,255,255,.82);
+}
+html[data-theme="dark"] .what-section .service-card,
+html[data-theme="dark"] .skills-section .skill-card,
+html[data-theme="dark"] .projects-section .project-card:not(.project-featured),
+html[data-theme="dark"] .courses-section .courses-accordion,
+html[data-theme="dark"] .contact-section .contact-card,
+html[data-theme="dark"] .about-section .about-copy,
+html[data-theme="dark"] .experience-section .timeline {
+  background-color: rgba(16,23,42,.88);
+}
+@media (max-width: 700px) {
+  html[data-theme="dark"] .projects-section,
+  html[data-theme="dark"] .experience-section {
+    background-attachment: scroll;
+  }
+}

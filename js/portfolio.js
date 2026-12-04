@@ -48,19 +48,8 @@
     });
   }
 
-  const expandableCards = document.querySelectorAll(".expandable-card");
-
-  if (expandableCards.length) {
-    const mobileLayout = window.matchMedia("(max-width: 700px)");
-    const setCardState = (event) => {
-      expandableCards.forEach((card) => {
-        card.open = !event.matches;
-      });
-    };
-
-    setCardState(mobileLayout);
-    mobileLayout.addEventListener("change", setCardState);
-  }
+  // Keep disclosure state stable while the viewport changes.
+  // Native <details> elements remain usable on both touch and desktop devices.
 })();
 
 

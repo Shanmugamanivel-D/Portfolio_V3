@@ -1714,3 +1714,148 @@ html[data-theme="dark"] .project-card:not(.project-featured) {
 }
 html[data-theme="dark"] .courses-accordion { box-shadow: 0 12px 34px rgba(0, 0, 0, .16); }
 html[data-theme="dark"] .certificate-preview-stage { background: #0c1324; }
+
+
+/* Subtle photographic section backgrounds — layered overlays keep copy clear */
+.what-section,
+.about-section,
+.skills-section,
+.projects-section,
+.experience-section,
+.courses-section,
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.what-section {
+  background-image:
+    linear-gradient(110deg, rgba(248,250,255,.97), rgba(248,250,255,.91)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=75");
+}
+.about-section {
+  background-image:
+    linear-gradient(105deg, rgba(255,255,255,.96), rgba(248,250,255,.91)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=75");
+}
+.skills-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.96), rgba(247,249,255,.91)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=75");
+}
+.projects-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.96), rgba(247,249,255,.91)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=75");
+}
+.experience-section {
+  background-image:
+    linear-gradient(110deg, rgba(255,255,255,.96), rgba(248,250,255,.92)),
+    url("https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1800&q=75");
+}
+.courses-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.96), rgba(247,249,255,.91)),
+    url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1800&q=75");
+}
+.contact-section {
+  background-image:
+    linear-gradient(110deg, rgba(247,249,255,.96), rgba(247,249,255,.91)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=75");
+}
+
+/* Keep cards legible and distinct above each section photograph. */
+.what-section .service-card,
+.skills-section .skill-card,
+.projects-section .project-card:not(.project-featured),
+.courses-section .courses-accordion,
+.contact-section .contact-card {
+  background-color: rgba(255,255,255,.94);
+  backdrop-filter: blur(5px);
+}
+.about-section .about-copy {
+  padding: clamp(20px, 3vw, 34px);
+  border: 1px solid rgba(210,220,238,.72);
+  border-radius: 16px;
+  background: rgba(255,255,255,.78);
+  backdrop-filter: blur(5px);
+}
+.experience-section .timeline {
+  padding: 26px 26px 26px 34px;
+  border: 1px solid rgba(210,220,238,.72);
+  border-radius: 16px;
+  background: rgba(255,255,255,.78);
+  backdrop-filter: blur(5px);
+}
+html[data-theme="dark"] .what-section,
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .skills-section,
+html[data-theme="dark"] .projects-section,
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .courses-section,
+html[data-theme="dark"] .contact-section {
+  background-blend-mode: normal;
+}
+html[data-theme="dark"] .what-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(16,23,42,.90)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .about-section {
+  background-image:
+    linear-gradient(105deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .skills-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .projects-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .experience-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .courses-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .contact-section {
+  background-image:
+    linear-gradient(110deg, rgba(16,23,42,.96), rgba(21,29,49,.92)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=75");
+}
+html[data-theme="dark"] .what-section .service-card,
+html[data-theme="dark"] .skills-section .skill-card,
+html[data-theme="dark"] .projects-section .project-card:not(.project-featured),
+html[data-theme="dark"] .courses-section .courses-accordion,
+html[data-theme="dark"] .contact-section .contact-card,
+html[data-theme="dark"] .about-section .about-copy,
+html[data-theme="dark"] .experience-section .timeline {
+  background-color: rgba(16,23,42,.88);
+  border-color: rgba(90,108,145,.48);
+}
+@media (max-width: 700px) {
+  .about-section .about-copy,
+  .experience-section .timeline {
+    padding: 20px;
+  }
+  .what-section,
+  .about-section,
+  .skills-section,
+  .projects-section,
+  .experience-section,
+  .courses-section,
+  .contact-section {
+    background-attachment: scroll;
+    background-position: center;
+  }
+}

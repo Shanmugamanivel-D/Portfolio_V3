@@ -1961,3 +1961,99 @@ html[data-theme="dark"] .experience-section .timeline {
     background-attachment: scroll;
   }
 }
+
+
+/* Responsive skills cards: keep headings visible at every viewport size. */
+.skills-section,
+.skills-section .container,
+.skills-grid {
+  min-width: 0;
+}
+.skills-grid {
+  align-items: start;
+}
+.skill-card {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  color: var(--ink);
+  box-sizing: border-box;
+}
+.skill-card > summary {
+  display: flex !important;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  color: var(--ink) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  list-style: none;
+  cursor: pointer;
+}
+.skill-card > summary::-webkit-details-marker { display: none; }
+.skill-card-title {
+  display: flex !important;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--ink) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.skill-card-title > span:last-child {
+  display: inline-block !important;
+  color: var(--ink) !important;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.skill-card .card-icon {
+  flex: 0 0 38px;
+}
+.skill-card .card-arrow {
+  display: inline-block;
+  flex: 0 0 auto;
+}
+.skill-card .chip-list {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.skill-card:not([open]) > .chip-list { display: none; }
+.skill-card[open] > .chip-list { display: flex; }
+@media (max-width: 700px) {
+  .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .skill-card {
+    width: 100%;
+    padding: 16px;
+    border-radius: 13px;
+  }
+  .skill-card > summary {
+    min-height: 48px;
+  }
+  .skill-card-title > span:last-child {
+    font-size: 14px;
+  }
+  .skill-card .chip-list {
+    row-gap: 8px;
+    column-gap: 7px;
+  }
+}
+@media (min-width: 701px) {
+  .skill-card > summary { cursor: pointer; }
+  .skill-card .card-arrow { display: inline-block; }
+}

@@ -2057,3 +2057,107 @@ html[data-theme="dark"] .experience-section .timeline {
   .skill-card > summary { cursor: pointer; }
   .skill-card .card-arrow { display: inline-block; }
 }
+
+
+/* Site-wide responsive safety: prevent clipped content and horizontal overflow. */
+*, *::before, *::after { box-sizing: border-box; }
+html { width: 100%; overflow-x: clip; }
+body { width: 100%; min-width: 320px; overflow-x: clip; }
+main, section, .container, .section-heading, .hero-grid,
+.about-grid, .experience-grid, .contact-grid,
+.service-grid, .skills-grid, .project-grid, .timeline {
+  min-width: 0;
+  max-width: 100%;
+}
+img, svg, video, canvas { max-width: 100%; }
+p, h1, h2, h3, h4, a, button, span { overflow-wrap: break-word; }
+
+/* Timeline: retain all visible education and experience content on small screens. */
+.timeline {
+  min-width: 0;
+  height: auto;
+  overflow: visible;
+}
+.timeline-item {
+  display: block;
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+.timeline-item > summary {
+  display: block;
+  min-width: 0;
+  cursor: pointer;
+}
+.timeline-item > summary::-webkit-details-marker { display: none; }
+.timeline-item > .timeline-details,
+.timeline-item > p.timeline-details {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.timeline-title-row,
+.timeline-role { min-width: 0; }
+.timeline-role strong,
+.timeline-role small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .experience-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+  .experience-grid .section-heading {
+    position: static;
+    top: auto;
+    margin-bottom: 0;
+  }
+  .experience-section .timeline {
+    width: 100%;
+    margin: 0;
+    padding: 20px 16px 20px 30px;
+  }
+  .timeline-item {
+    padding: 0 0 24px;
+  }
+  .timeline-item:last-child { padding-bottom: 0; }
+  .timeline-item > summary {
+    padding: 0;
+  }
+  .timeline-item .timeline-date {
+    display: block;
+    margin: 0 0 7px;
+    line-height: 1.5;
+  }
+  .timeline-title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .timeline-role { flex: 1 1 auto; }
+  .timeline-details {
+    display: block;
+    margin: 10px 0 0;
+    line-height: 1.65;
+  }
+  .timeline-item:not([open]) > .timeline-details { display: none; }
+  .timeline-dot { left: -29px; }
+  .hero-grid, .about-grid, .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero-copy, .hero-visual { min-width: 0; }
+  .hero-actions { align-items: stretch; }
+  .hero-actions .button { max-width: 100%; }
+  .course-certificate-link { min-width: 0; }
+  .certificate-dialog { max-width: calc(100vw - 20px); }
+}
+@media (min-width: 701px) and (max-width: 1024px) {
+  .container { width: min(100% - 48px, 900px); }
+  .experience-grid { gap: 38px; }
+  .about-grid, .contact-grid { gap: 36px; }
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
